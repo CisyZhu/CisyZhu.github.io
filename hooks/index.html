@@ -61,7 +61,7 @@
 <meta name="keywords" content="react,hooks">
 <meta property="og:type" content="article">
 <meta property="og:title" content="React Hooks">
-<meta property="og:url" content="http://cisy.me/hooks/index.html">
+<meta property="og:url" content="https://cisyzhu.github.io/hooks/index.html">
 <meta property="og:site_name" content="Cisy 的博客">
 <meta property="og:description" content="Hooks 在 React v16.7.0-alpha 及以上版本中可用，可以在函数组件中使用类似类函数中的 state(状态) 和其他 React 功能。具体的功能和用法在 官方文档 中有非常详尽的介绍，这里主要是提炼一些我认为值得注意的点以及表述一些自己的思考。 什么是 HooksHooks 是一个 React 函数组件内一类特殊的函数（通常以 “use” 开头，比如 “useState”），">
 <meta property="og:locale" content="zh-Hans">
@@ -325,7 +325,7 @@
 <p>可以看出来，这种写法类比到类组件中就相当于 this.state 和 this.setState，只不过这里每次只能处理一个 state。有同学可能会说这样好麻烦，state 如果很多的话写 useState 都要写一长串。但这种写法其实很方便我们将 state 归类处理，即将同类的 state 合并到一个对象中作为 <code>initialState</code>，逻辑更清晰，也方便未来将一些相关逻辑提取到自定义 Hook 中。</p>
 <figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> [position, setPosition] = useState(&#123; <span class="attr">left</span>: <span class="number">0</span>, <span class="attr">top</span>: <span class="number">0</span> &#125;);</span><br><span class="line"><span class="keyword">const</span> [size, setSize] = useState(&#123; <span class="attr">width</span>: <span class="number">100</span>, <span class="attr">height</span>: <span class="number">100</span> &#125;);</span><br></pre></td></tr></table></figure>
 <blockquote>
-<p>另外，<code>setState</code> 和 this.setState 一样，同步写法前面的赋值会被最后一个覆盖，可以看 <a href="https://cisy.me/setState2/">我之前整理的规则</a>，<code>setState</code>也同样能接受一个函数。</p>
+<p>另外，<code>setState</code> 和 this.setState 一样，同步写法前面的赋值会被最后一个覆盖，可以看 <a href="https://cisyzhu.github.io/setState2/">我之前整理的规则</a>，<code>setState</code>也同样能接受一个函数。</p>
 </blockquote>
 <h4 id="useEffect"><a href="#useEffect" class="headerlink" title="useEffect"></a>useEffect</h4><p>相当于类函数中的生命周期函数的作用，不同的是，传递给 <code>useEffect</code> 的函数会在 layout(布局) 和 paint(绘制) 后触发。这使得它适用于许多常见的 side effects ，例如设置订阅和事件处理程序，因为大多数类型的工作不应阻止浏览器更新屏幕。</p>
 <p>然而当你需要在浏览器绘制之前同步触发一些事件，就需要用到 <a href="http://react.html.cn/docs/hooks-reference.html#uselayouteffect" target="_blank" rel="noopener"><code>useLayoutEffect</code></a>，它和 useEffect 除了触发时间之外没什么不同。</p>
@@ -822,7 +822,7 @@
       var disqus_shortname = 'cisy';
       var disqus_identifier = 'hooks/';
       var disqus_title = 'React Hooks';
-      var disqus_url = 'http://cisy.me/hooks/';
+      var disqus_url = 'https://cisyzhu.github.io/hooks/';
 
       function run_disqus_script(disqus_script){
         var dsq = document.createElement('script');
