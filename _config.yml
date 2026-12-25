@@ -12,7 +12,7 @@ timezone:
 
 # URL
 ## If your site is put in a subdirectory, set url as 'http://yoursite.com/child' and root as '/child/'
-url: http://cisy.me
+url: https://cisyzhu.github.io
 root: /
 permalink: :title/ 
 permalink_defaults:
@@ -70,7 +70,7 @@ theme: next
 ## Docs: https://hexo.io/docs/deployment.html
 deploy:
   type: git
-  repository: git@github.com:ZhuJingSi/ZhuJingSi.github.io.git
+  repository: git@github.com:CisyZhu/CisyZhu.github.io.git
   branch: master
 
 # Sidebar Avatar

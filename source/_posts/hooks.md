@@ -67,7 +67,7 @@ const [position, setPosition] = useState({ left: 0, top: 0 });
 const [size, setSize] = useState({ width: 100, height: 100 });
 ```
 
-> 另外，`setState` 和 this.setState 一样，同步写法前面的赋值会被最后一个覆盖，可以看 [我之前整理的规则](https://cisy.me/setState2/)，`setState`也同样能接受一个函数。
+> 另外，`setState` 和 this.setState 一样，同步写法前面的赋值会被最后一个覆盖，可以看 [我之前整理的规则](https://cisyzhu.github.io/setState2/)，`setState`也同样能接受一个函数。
 
 #### useEffect
 
